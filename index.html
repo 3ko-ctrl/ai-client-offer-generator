@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Client Offer Generator</title>
+  <meta name="description" content="Generate a sharper freelance or consulting offer, outreach opener, CTA, and follow-up in minutes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Offer clarity before outreach</div>
+        <h1>AI Client Offer Generator</h1>
+        <p>
+          Turn a fuzzy service into a sharper offer, opener, CTA, and follow-up line you can use today.
+        </p>
+      </div>
+      <aside class="hero-card">
+        <div class="hero-card-label">Best for</div>
+        <ul>
+          <li>Freelancers tightening their pitch</li>
+          <li>Consultants shaping a niche offer</li>
+          <li>Operators who need better outreach angles</li>
+        </ul>
+      </aside>
+    </header>
+
+    <main class="workspace">
+      <section class="panel form-panel">
+        <div class="panel-head">
+          <h2>Build your offer</h2>
+          <p>Fill this out once. The generator will turn it into usable client-facing language.</p>
+        </div>
+
+        <form id="offer-form" class="offer-form">
+          <div class="field-grid two-up">
+            <label class="field">
+              <span>Niche</span>
+              <input id="niche" name="niche" type="text" placeholder="e.g. B2B SaaS" required>
+            </label>
+            <label class="field">
+              <span>Service</span>
+              <input id="service" name="service" type="text" placeholder="e.g. outbound appointment setting" required>
+            </label>
+          </div>
+
+          <div class="field-grid two-up">
+            <label class="field">
+              <span>Target client</span>
+              <input id="client" name="client" type="text" placeholder="e.g. founder-led SaaS teams" required>
+            </label>
+            <label class="field">
+              <span>Price range</span>
+              <input id="price" name="price" type="text" placeholder="e.g. $2k-$4k / month" required>
+            </label>
+          </div>
+
+          <div class="field-grid two-up">
+            <label class="field">
+              <span>Primary channel</span>
+              <select id="channel" name="channel">
+                <option value="email">Cold email</option>
+                <option value="linkedin">LinkedIn DM</option>
+                <option value="instagram">Instagram DM</option>
+                <option value="twitter">X / Twitter DM</option>
+                <option value="call">Sales call</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Differentiator</span>
+              <input id="differentiator" name="differentiator" type="text" placeholder="e.g. blend AI systems with hands-on implementation">
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Desired outcome</span>
+            <input id="outcome" name="outcome" type="text" placeholder="e.g. book more qualified demos without hiring more SDRs" required>
+          </label>
+
+          <div class="actions">
+            <button class="primary-btn" type="submit">Generate offer</button>
+            <button class="ghost-btn" type="button" id="share-state">Copy share link</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel result-panel" id="result-panel" aria-live="polite">
+        <div class="panel-head">
+          <h2>Your operator stack</h2>
+          <p>These outputs are designed to be specific enough to use immediately.</p>
+        </div>
+
+        <div class="result-list" id="result-list">
+          <article class="result-card">
+            <div class="result-header">
+              <h3>Offer statement</h3>
+              <button class="copy-btn" data-copy="offer-statement">Copy</button>
+            </div>
+            <p id="offer-statement" class="result-body muted">Generate your offer to see the result here.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-header">
+              <h3>Pain-point framing</h3>
+              <button class="copy-btn" data-copy="pain-framing">Copy</button>
+            </div>
+            <p id="pain-framing" class="result-body muted">The strongest client-facing problem angle will appear here.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-header">
+              <h3>Outreach opener</h3>
+              <button class="copy-btn" data-copy="outreach-opener">Copy</button>
+            </div>
+            <p id="outreach-opener" class="result-body muted">You’ll get a channel-specific opener here.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-header">
+              <h3>CTA</h3>
+              <button class="copy-btn" data-copy="cta-line">Copy</button>
+            </div>
+            <p id="cta-line" class="result-body muted">The next-step ask goes here.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-header">
+              <h3>Follow-up line</h3>
+              <button class="copy-btn" data-copy="follow-up">Copy</button>
+            </div>
+            <p id="follow-up" class="result-body muted">A useful follow-up prompt will appear here.</p>
+          </article>
+
+          <article class="result-card accent">
+            <div class="result-header">
+              <h3>Next move</h3>
+            </div>
+            <p id="next-move" class="result-body muted">Use this output to tighten your page, DM, or email, then upsell into your full client acquisition system.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      <p>This tool is part of The Content Forge revenue stack.</p>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
